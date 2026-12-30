@@ -12,28 +12,32 @@ const stages = [
     number: "01",
     title: "Discover",
     subtitle: "Understand the opportunity.",
-    description: "We understand your goals, audience and challenges before choosing the right digital solution.",
+    description:
+      "We understand your goals, audience and challenges before choosing the right digital solution.",
     items: ["Project discovery", "Business requirements", "Digital strategy"],
   },
   {
     number: "02",
     title: "Design",
     subtitle: "Create with intention.",
-    description: "We turn ideas into thoughtful interfaces and experiences that are clear, useful and memorable.",
+    description:
+      "We turn ideas into thoughtful interfaces and experiences that are clear, useful and memorable.",
     items: ["UI/UX design", "Wireframes", "Brand direction"],
   },
   {
     number: "03",
     title: "Develop",
     subtitle: "Build it properly.",
-    description: "We develop responsive websites, intelligent systems and digital products around your needs.",
+    description:
+      "We develop responsive websites, intelligent systems and digital products around your needs.",
     items: ["Web development", "AI & automation", "Data solutions"],
   },
   {
     number: "04",
     title: "Grow",
     subtitle: "Keep moving forward.",
-    description: "We help improve visibility, understand performance and make your digital presence work harder.",
+    description:
+      "We help improve visibility, understand performance and make your digital presence work harder.",
     items: ["Digital marketing", "SEO", "Analytics & optimization"],
   },
 ];
@@ -87,8 +91,12 @@ export default function App() {
                 businesses work smarter, connect better and move forward.
               </p>
               <div className="hero-actions">
-                <a href="#contact" className="primary-button">Start a project ↗</a>
-                <a href="#services" className="secondary-button">Explore our services ↓</a>
+                <a href="#contact" className="primary-button">
+                  Start a project ↗
+                </a>
+                <a href="#services" className="secondary-button">
+                  Explore our services ↓
+                </a>
               </div>
             </div>
 
@@ -165,15 +173,17 @@ export default function App() {
             <em> Design should make it feel effortless.</em>
           </h2>
           <p>
-            We bring creative thinking and technical execution together,
-            helping businesses turn complex ideas into useful digital experiences.
+            We bring creative thinking and technical execution together, helping
+            businesses turn complex ideas into useful digital experiences.
           </p>
         </section>
 
         <section className="journey-section section" id="process">
           <div className="section-heading">
             <span className="eyebrow">How we work</span>
-            <h2>One clear journey. <em>From start to growth.</em></h2>
+            <h2>
+              One clear journey. <em>From start to growth.</em>
+            </h2>
             <p>
               A thoughtful process that takes your project from the first
               conversation to a solution ready for the real world.
@@ -190,7 +200,9 @@ export default function App() {
                 <h4>{stage.subtitle}</h4>
                 <p>{stage.description}</p>
                 <ul>
-                  {stage.items.map((item) => <li key={item}>{item}</li>)}
+                  {stage.items.map((item) => (
+                    <li key={item}>{item}</li>
+                  ))}
                 </ul>
               </article>
             ))}
@@ -200,15 +212,16 @@ export default function App() {
         <section className="services-new section" id="services">
           <div className="section-heading">
             <span className="eyebrow">What we bring to the table</span>
-            <h2>Everything you need to <em>move forward.</em></h2>
-            <p>Explore our services, capabilities and the technologies we use.</p>
+            <h2>
+              Everything you need to <em>move forward.</em>
+            </h2>
+            <p>
+              Explore our services, capabilities and the technologies we use.
+            </p>
           </div>
           <div className="service-grid">
             {services.map((service) => (
-              <ServiceCard
-                key={service.number}
-                service={service}
-              />
+              <ServiceCard key={service.number} service={service} />
             ))}
           </div>
         </section>
@@ -217,7 +230,9 @@ export default function App() {
           <div className="work-heading">
             <div>
               <span className="eyebrow">Selected inspiration</span>
-              <h2>Good digital work <em>speaks for itself.</em></h2>
+              <h2>
+                Good digital work <em>speaks for itself.</em>
+              </h2>
             </div>
             <span className="work-count">01 / FEATURED REFERENCE</span>
           </div>
@@ -228,13 +243,19 @@ export default function App() {
             className="featured-project"
           >
             <div className="featured-project-image">
-              <img src={wrtImage} alt="Writing Joyful Memories website preview" />
+              <img
+                src={wrtImage}
+                alt="Writing Joyful Memories website preview"
+              />
             </div>
             <div className="featured-project-info">
               <div>
                 <span className="eyebrow">External website reference</span>
                 <h3>Writing Joyful Memories</h3>
-                <p>An example of a warm, personal digital experience. Explore the original website.</p>
+                <p>
+                  An example of a warm, personal digital experience. Explore the
+                  original website.
+                </p>
               </div>
               <span className="project-arrow">↗</span>
             </div>
@@ -247,19 +268,39 @@ export default function App() {
         <section className="values-section section">
           <div className="values-intro">
             <span className="eyebrow">The way we think</span>
-            <h2>Good work comes from <em>good decisions.</em></h2>
+            <h2>
+              Good work comes from <em>good decisions.</em>
+            </h2>
             <p>
-              Our focus is on creating solutions that are useful, considered
-              and built around the actual needs of your business.
+              Our focus is on creating solutions that are useful, considered and
+              built around the actual needs of your business.
             </p>
-            <a href="#contact" className="text-button">Tell us what you're planning ↗</a>
+            <a href="#contact" className="text-button">
+              Tell us what you're planning ↗
+            </a>
           </div>
           <div className="values-list">
             {[
-              ["01", "Purpose before pixels", "We understand the problem before deciding what to build."],
-              ["02", "Clarity over complexity", "We make digital experiences easier to understand and use."],
-              ["03", "Built for real people", "We consider the people who will actually use your product."],
-              ["04", "Always improving", "We believe good digital products should keep evolving."],
+              [
+                "01",
+                "Purpose before pixels",
+                "We understand the problem before deciding what to build.",
+              ],
+              [
+                "02",
+                "Clarity over complexity",
+                "We make digital experiences easier to understand and use.",
+              ],
+              [
+                "03",
+                "Built for real people",
+                "We consider the people who will actually use your product.",
+              ],
+              [
+                "04",
+                "Always improving",
+                "We believe good digital products should keep evolving.",
+              ],
             ].map(([number, title, description]) => (
               <article className="value-row" key={number}>
                 <span>{number}</span>
@@ -278,7 +319,9 @@ export default function App() {
         <section className="faq-section section" id="faq">
           <div className="faq-heading">
             <span className="eyebrow">Good questions</span>
-            <h2>Things you might <em>want to know.</em></h2>
+            <h2>
+              Things you might <em>want to know.</em>
+            </h2>
             <p>Some answers before we get started.</p>
           </div>
           <div className="faq-list">
@@ -301,7 +344,9 @@ export default function App() {
             <div className="contact-aside">
               <span>LET'S START A CONVERSATION</span>
               <h3>Every good project starts with a good conversation.</h3>
-              <a href="mailto:hello@yourdomain.com">hello@yourdomain.com ↗</a>
+              <a href="mailto:studiopeachwork@gmail.com">
+                studiopeachwork@gmail.com ↗
+              </a>
             </div>
             <ContactForm />
           </div>
@@ -309,7 +354,9 @@ export default function App() {
       </main>
 
       <footer className="new-footer">
-        <a className="logo" href="#home">studio<span>peach.</span></a>
+        <a className="logo" href="#home">
+          studio<span>peach.</span>
+        </a>
         <p>Thoughtful technology. Meaningful experiences.</p>
         <div>
           <a href="#services">Services</a>
@@ -317,7 +364,9 @@ export default function App() {
           <a href="#feedback">Feedback</a>
           <a href="#contact">Contact</a>
         </div>
-        <small>© {new Date().getFullYear()} Studio Peach. All rights reserved.</small>
+        <small>
+          © {new Date().getFullYear()} Studio Peach. All rights reserved.
+        </small>
       </footer>
     </div>
   );

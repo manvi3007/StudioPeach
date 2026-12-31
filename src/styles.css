@@ -163,7 +163,7 @@ h2 em {
 .contact-copy > p {
   max-width: 490px;
   color: var(--muted);
-  font-size: 16px;
+  font-size: 18px;
   line-height: 1.9;
 }
 
@@ -341,7 +341,7 @@ h2 em {
 .service-card > p,
 .project-info p {
   color: var(--muted);
-  font-size: 15px;
+  font-size: 17px;
   line-height: 1.8;
 }
 
@@ -385,6 +385,45 @@ h2 em {
   display: flex;
   flex-wrap: wrap;
   gap: 8px;
+}
+
+/* Increase supporting text while preserving headings and FAQ typography. */
+.hero-copy > p,
+.statement-section > p,
+.section-heading > p,
+.journey-card p,
+.service-card > p,
+.project-info p,
+.featured-project-info p,
+.values-intro > p,
+.value-row p,
+.testimonial-card p {
+  font-size: 18px;
+}
+
+.journey-card ul,
+.service-details ul,
+.tech-list,
+.service-card li {
+  font-size: 16px;
+}
+
+.hero-actions .primary-button,
+.hero-actions .secondary-button,
+.text-button,
+.explore-button,
+.contact-aside a,
+.contact-form label,
+.contact-form input,
+.contact-form textarea,
+.contact-form select {
+  font-size: 14px;
+}
+
+.contact-form input,
+.contact-form textarea,
+.contact-form select {
+  font-size: 16px;
 }
 
 .tech-list span,
@@ -478,7 +517,7 @@ h2 em {
 
 .testimonial-card p {
   color: var(--muted);
-  font-size: 15px;
+  font-size: 17px;
   line-height: 1.8;
 }
 
@@ -713,7 +752,7 @@ h2 em {
   max-width: 490px;
   color: var(--muted);
   line-height: 1.9;
-  font-size: 17px;
+  font-size: 19px;
 }
 
 .hero-side {
@@ -829,7 +868,7 @@ h2 em {
   max-width: 550px;
   color: var(--muted);
   line-height: 1.9;
-  font-size: 16px;
+  font-size: 18px;
 }
 
 .journey-section {
@@ -880,14 +919,14 @@ h2 em {
 
 .journey-card p {
   color: var(--muted);
-  font-size: 15px;
+  font-size: 17px;
   line-height: 1.8;
 }
 
 .journey-card ul {
   padding-left: 16px;
   color: var(--accent-dark);
-  font-size: 13px;
+  font-size: 15px;
   line-height: 2;
 }
 
@@ -986,7 +1025,7 @@ h2 em {
 
 .featured-project-info p {
   color: var(--muted);
-  font-size: 15px;
+  font-size: 17px;
 }
 
 .project-arrow {
@@ -1026,7 +1065,7 @@ h2 em {
 
 .values-intro > p {
   color: var(--muted);
-  font-size: 16px;
+  font-size: 18px;
   line-height: 1.9;
 }
 
@@ -1057,7 +1096,7 @@ h2 em {
 
 .value-row p {
   color: var(--muted);
-  font-size: 15px;
+  font-size: 17px;
   margin: 0;
   line-height: 1.7;
 }
@@ -1082,7 +1121,7 @@ h2 em {
 
 .faq-heading p {
   color: var(--muted);
-  font-size: 15px;
+  font-size: 17px;
 }
 
 .faq-list {
@@ -1115,7 +1154,7 @@ h2 em {
 
 .faq-item > p {
   color: var(--muted);
-  font-size: 16px;
+  font-size: 18px;
   line-height: 1.9;
   padding: 0 30px 20px 0;
 }

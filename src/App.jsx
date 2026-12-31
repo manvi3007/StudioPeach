@@ -260,9 +260,6 @@ export default function App() {
               <span className="project-arrow">↗</span>
             </div>
           </a>
-          <p className="reference-note">
-            This is a design reference, not a claim of agency project work.
-          </p>
         </section>
 
         <section className="values-section section">

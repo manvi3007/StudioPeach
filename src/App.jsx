@@ -44,24 +44,24 @@ const stages = [
 
 const faqs = [
   {
-    q: "What services do you provide?",
-    a: "We offer web development, AI and automation, data analytics, digital marketing and UI/UX design.",
+    q: "What services does Studio Peach offer?",
+    a: "Studio Peach offers web development, AI-powered solutions and automation, data analytics, digital marketing, and UI/UX design to help businesses grow digitally.",
   },
   {
-    q: "Can I hire you for just one service?",
-    a: "Yes. You can work with us for an individual service or combine multiple services into one project.",
+    q: "Can businesses hire Studio Peach for individual services?",
+    a: "Yes. Studio Peach offers both individual services and comprehensive digital solutions based on each client's requirements.",
   },
   {
-    q: "How does a project usually start?",
-    a: "We begin with a conversation about your goals, requirements, timeline and expectations. We then propose a suitable scope.",
+    q: "How does the project process work at Studio Peach?",
+    a: "Every project begins with understanding the client's goals and requirements, followed by planning, design, development, testing, and final delivery.",
   },
   {
-    q: "Will my website work on mobile devices?",
-    a: "Yes. Responsive design is part of our website development approach, so the experience adapts to different screen sizes.",
+    q: "Are Studio Peach's websites mobile-friendly?",
+    a: "Yes. Studio Peach develops responsive websites designed to provide a seamless experience across desktops, tablets, and mobile devices.",
   },
   {
-    q: "Can you maintain my website after launch?",
-    a: "We can discuss ongoing maintenance, updates and improvements depending on your project requirements.",
+    q: "Does Studio Peach provide website maintenance after launch?",
+    a: "Yes. Studio Peach can provide ongoing website maintenance, updates, performance improvements, and technical support after launch.",
   },
 ];
 
